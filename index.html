@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Prova Prática de Programação para Web - 2º Ano</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Tom Select -->
+    <link href="https://cdn.jsdelivr.net/npm/tom-select/dist/css/tom-select.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+</head>
+
+<body>
+
+    <div class="background"></div>
+
+    <div class="container">
+
+        <!-- HEADER -->
+        <div class="header-card">
+
+            <div class="logo-circle">
+                <i class="fa-solid fa-globe"></i>
+            </div>
+
+            <h1>Prova Prática de Programação para Web - 2º Ano</h1>
+
+            <p>Listas, Tabelas, Menus e Formulários</p>
+
+        </div>
+
+        <!-- FORM -->
+        <div class="main-card">
+
+            <form id="provaForm"
+                action="https://script.google.com/macros/s/AKfycbw-bbKqHcTixmBRo92Zsb7udkr3lmteo9B0laCAFX-8XmF_QvbIGf5HHsc82dwYWZvbYg/exec"
+                method="POST"
+                enctype="multipart/form-data">
+
+                <input type="hidden"
+                    name="subject"
+                    id="emailSubject">
+
+                <!-- DADOS -->
+                <input type="hidden"
+                    name="Aluno"
+                    id="hiddenAluno">
+
+                <input type="hidden"
+                    name="Matrícula"
+                    id="hiddenMatricula">
+
+                <input type="hidden"
+                    name="Horário do envio"
+                    id="hiddenHorario">
+
+                <!-- ALUNO -->
+                <div class="form-group">
+
+                    <label>Aluno</label>
+
+                    <select id="alunoSelect" required>
+
+						<option value="">Selecione...</option>
+
+						<option value="2025127IINF0003|Adaias Tomaz da Silva Oliveira Sobrinho">2025127IINF0003 - Adaias Tomaz da Silva Oliveira Sobrinho</option>
+						<option value="2025127IINF0005|Adao Oliveira da Silva Neto">2025127IINF0005 - Adao Oliveira da Silva Neto</option>
+						<option value="2025127IINF0026|Ana Clara Santos Oliveira">2025127IINF0026 - Ana Clara Santos Oliveira</option>
+						<option value="2025127IINF0031|Ana Luiza Lira Dias">2025127IINF0031 - Ana Luiza Lira Dias</option>
+						<option value="2025127IINF0036|Antonio Jose Lemos de Oliveira">2025127IINF0036 - Antonio Jose Lemos de Oliveira</option>
+						<option value="2025127IINF0030|Antonio Miguel Pereira Pinto">2025127IINF0030 - Antonio Miguel Pereira Pinto</option>
+						<option value="2025127IINF0024|Arthur de Araujo Lima">2025127IINF0024 - Arthur de Araujo Lima</option>
+						<option value="2025127IINF0038|Bruno Vasconcelos Bitencourt">2025127IINF0038 - Bruno Vasconcelos Bitencourt</option>
+						<option value="2025127IINF0018|Carlos Gabriel Oliveira da Costa">2025127IINF0018 - Carlos Gabriel Oliveira da Costa</option>
+						<option value="2025127IINF0040|Emilly Maria da Silva Araujo">2025127IINF0040 - Emilly Maria da Silva Araujo</option>
+						<option value="2025127IINF0002|Evilee Costa dos Santos">2025127IINF0002 - Evilee Costa dos Santos</option>
+						<option value="2025127IINF0028|Giovanna Pereira Visgueira">2025127IINF0028 - Giovanna Pereira Visgueira</option>
+						<option value="2025127IINF0029|Grazyelle Evelyn da Silva Ribeiro">2025127IINF0029 - Grazyelle Evelyn da Silva Ribeiro</option>
+						<option value="2025127IINF0021|Gustavo Calaca de Oliveira">2025127IINF0021 - Gustavo Calaca de Oliveira</option>
+						<option value="2025127IINF0010|Gustavo Henrique Fonseca Rodrigues Alves">2025127IINF0010 - Gustavo Henrique Fonseca Rodrigues Alves</option>
+						<option value="2025127IINF0042|Hythalo Guilherme e Silva Lima">2025127IINF0042 - Hythalo Guilherme e Silva Lima</option>
+						<option value="2025127IINF0008|Iara de Andrade Barros">2025127IINF0008 - Iara de Andrade Barros</option>
+						<option value="2025127IINF0037|Isaac Felipe de Araujo Correa">2025127IINF0037 - Isaac Felipe de Araujo Correa</option>
+						<option value="2025127IINF0012|Izadora Ribeiro Azevedo">2025127IINF0012 - Izadora Ribeiro Azevedo</option>
+						<option value="2025127IINF0025|Jose Vitor de Sousa Campos Freire">2025127IINF0025 - Jose Vitor de Sousa Campos Freire</option>
+						<option value="2025127IINF0004|Kayk Eduardo Lira da Silva">2025127IINF0004 - Kayk Eduardo Lira da Silva</option>
+						<option value="2025127IINF0022|Leticia Maria do Nascimento Monteiro">2025127IINF0022 - Leticia Maria do Nascimento Monteiro</option>
+						<option value="2025127IINF0039|Luis Otavio Leite Barroso">2025127IINF0039 - Luis Otavio Leite Barroso</option>
+						<option value="2025127IINF0014|Luiz Paulo Jesus dos Santos">2025127IINF0014 - Luiz Paulo Jesus dos Santos</option>
+						<option value="2025127IINF0035|Maria Cecilia Silva Garces">2025127IINF0035 - Maria Cecilia Silva Garces</option>
+						<option value="2025127IINF0001|Maria Eduarda de Sousa Viveiros">2025127IINF0001 - Maria Eduarda de Sousa Viveiros</option>
+						<option value="2025127IINF0011|Maria Fernanda Rodrigues do Vale">2025127IINF0011 - Maria Fernanda Rodrigues do Vale</option>
+						<option value="2025127IINF0033|Maria Gabriele de Sousa e Silva">2025127IINF0033 - Maria Gabriele de Sousa e Silva</option>
+						<option value="2025127IINF0032|Maria Gabrielly Gomes Canuto de Sousa">2025127IINF0032 - Maria Gabrielly Gomes Canuto de Sousa</option>
+						<option value="2025127IINF0015|Maria Gabriely Lima Soares">2025127IINF0015 - Maria Gabriely Lima Soares</option>
+						<option value="2025127IINF0013|Mariana Vitoria de Sousa Ferreira">2025127IINF0013 - Mariana Vitoria de Sousa Ferreira</option>
+						<option value="2025127IINF0023|Marilia Silva Rocha">2025127IINF0023 - Marilia Silva Rocha</option>
+						<option value="2025127IINF0034|Mateus Marques de Oliveira Paz">2025127IINF0034 - Mateus Marques de Oliveira Paz</option>
+						<option value="2025127IINF0027|Pedro Eduardo Sarafim Oliveira">2025127IINF0027 - Pedro Eduardo Sarafim Oliveira</option>
+						<option value="2025127IINF0009|Pyetro Moreira da Silva Santos">2025127IINF0009 - Pyetro Moreira da Silva Santos</option>
+						<option value="2025127IINF0007|Renato Macedo de Carvalho">2025127IINF0007 - Renato Macedo de Carvalho</option>
+						<option value="2025127IINF0020|Roberta Lorrane da Silva Sales">2025127IINF0020 - Roberta Lorrane da Silva Sales</option>
+						<option value="2025127IINF0017|Samara Cristina Inacio Buna">2025127IINF0017 - Samara Cristina Inacio Buna</option>
+						<option value="2025127IINF0041|Thays Kelly do Nascimento Silva">2025127IINF0041 - Thays Kelly do Nascimento Silva</option>
+						<option value="2025127IINF0006|Ycaro Barros dos Santos">2025127IINF0006 - Ycaro Barros dos Santos</option>
+
+					</select>
+
+                </div>
+
+                <!-- PROJETO -->
+                <div class="form-group">
+
+                    <label>Projeto HTML/CSS (.zip)</label>
+
+                    <input
+                        type="file"
+                        id="projeto"
+                        name="projeto"
+                        accept=".zip"
+                        required>
+
+                </div>
+
+                <!-- BOTÃO -->
+                <button type="submit" id="submitBtn">
+
+                    <i class="fa-solid fa-paper-plane"></i>
+
+                    Enviar Prova
+
+                </button>
+
+            </form>
+
+        </div>
+
+        <!-- INFO -->
+        <div class="info-card">
+
+            <h2>Instruções Importantes</h2>
+
+            <ul>
+
+                <li>Selecione corretamente seu nome na lista.</li>
+
+                <li>Envie apenas <strong>um único arquivo .zip</strong> contendo todo o projeto desenvolvido.</li>
+
+                <li>O arquivo deve conter os arquivos HTML, CSS e demais recursos utilizados (imagens, ícones etc.).</li>
+
+                <li>Não envie arquivos separados; compacte todo o projeto em um único arquivo.</li>
+
+                <li>Apenas arquivos com extensão <strong>.zip</strong> serão aceitos.</li>
+
+                <li>O horário do envio será registrado automaticamente.</li>
+
+                <li>Confira cuidadosamente o conteúdo do arquivo antes de enviá-lo.</li>
+
+                <li>Após clicar em <strong>ENVIAR PROVA</strong>, aguarde a confirmação na tela.</li>
+
+                <li>Não feche o navegador durante o envio.</li>
+				
+				<li>
+					Baixe o PDF com as instruções da avaliação
+					<a href="Prog-Web-Prova-Bimestral-16-07-2026.pdf"
+					   target="_blank"
+					   style="color:#6fdc93;font-weight:bold;">
+						(clique aqui)
+					</a>.
+				</li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+    <!-- TOM SELECT -->
+    <script src="https://cdn.jsdelivr.net/npm/tom-select/dist/js/tom-select.complete.min.js"></script>
+
+    <!-- SCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

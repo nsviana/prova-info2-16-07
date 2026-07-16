@@ -1,0 +1,186 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    background: #07130d;
+    color: white;
+    overflow-x: hidden;
+}
+
+.background {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background:
+            radial-gradient(circle at top left, #0d5a34 0%, transparent 40%),
+            radial-gradient(circle at bottom right, #0d5a34 0%, transparent 40%);
+    z-index: -1;
+}
+
+.container {
+    width: 100%;
+    max-width: 900px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+.header-card,
+.main-card,
+.info-card {
+    background: rgba(255,255,255,0.06);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 20px;
+    padding: 30px;
+    margin-bottom: 25px;
+}
+
+.header-card {
+    text-align: center;
+}
+
+.logo-circle {
+    width: 90px;
+    height: 90px;
+    background: #11a84c;
+    border-radius: 50%;
+    margin: auto auto 20px auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 40px;
+}
+
+.header-card h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.header-card p {
+    color: #d1d1d1;
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+input[type=file] {
+    width: 100%;
+    padding: 14px;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 12px;
+    color: white;
+    position: relative;
+    z-index: 1;
+}
+
+button {
+    width: 100%;
+    padding: 18px;
+    border: none;
+    border-radius: 14px;
+    background: #11a84c;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #0d863d;
+    transform: translateY(-2px);
+}
+
+.info-card h2 {
+    margin-bottom: 20px;
+}
+
+.info-card ul {
+    padding-left: 20px;
+}
+
+.info-card li {
+    margin-bottom: 12px;
+    color: #d8d8d8;
+}
+
+.ts-wrapper {
+    z-index: 9999;
+}
+
+.ts-control {
+    background: #1b1f1d !important;
+    border: 1px solid #2d6b48 !important;
+    border-radius: 12px !important;
+    min-height: 52px !important;
+    padding: 10px !important;
+    box-shadow: none !important;
+}
+
+.ts-control input {
+    color: white !important;
+}
+
+.ts-control .item {
+    color: white !important;
+    font-size: 15px;
+}
+
+.ts-dropdown {
+    background: #1b1f1d !important;
+    border: 1px solid #2d6b48 !important;
+    border-radius: 12px !important;
+    margin-top: 8px !important;
+    overflow: hidden !important;
+    z-index: 99999 !important;
+}
+
+.ts-dropdown-content {
+    max-height: 220px !important;
+    overflow-y: auto !important;
+}
+
+.ts-dropdown .option {
+    padding: 12px !important;
+    color: white !important;
+    background: #1b1f1d !important;
+    border-bottom: 1px solid rgba(255,255,255,0.04);
+}
+
+.ts-dropdown .option:hover,
+.ts-dropdown .active {
+    background: #11a84c !important;
+    color: white !important;
+}
+
+@media(max-width: 700px){
+
+    .header-card h1 {
+        font-size: 1.4rem;
+    }
+
+    .container {
+        padding: 15px;
+    }
+
+    .header-card,
+    .main-card,
+    .info-card {
+        padding: 20px;
+    }
+}
